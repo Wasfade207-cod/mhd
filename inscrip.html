@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+    <html lang="fr-FR">
+        <head>
+            <title>Inscripstion Groupe Mourchid Excellence</title>
+            <meta charset="utf-8">
+            <meta name="viewport" content="width=device-width, initial-scale=1.0">
+            <link rel="stylesheet" href="style.css">
+        </head>
+        <body>
+            <header>
+                <h2>Bienvenue! Vous êtes sur le site internet du Groupe Mourchid Excellence 🎓.</h2>
+                <div>
+                    <nav>
+                        <button class="burger" onclick="Menu()">≡</button>
+                        <ul id="menu">
+                            <li><a href="index.html">Accueil</a> </li>
+                            <li><a href="planning.html" target="_blank">Planning</a> </li>
+                            <li><a href="travaux.html" target="_blank">Travaux</a> </li>
+                            <li><a href="paiement.html" target="_blank">Paiement</a> </li>
+                            <li><a href="compte.html" target="_blank">Connexion</a> </li>
+                            <li><a href="inscrip.html">Inscription</a> </li>
+                        </ul>
+                    </nav>
+                </div>
+            </header>
+            <main>
+                <div class="sign">
+                    <div class="logo">
+                        <img src="logo.jpg" alt="logo de l'organisation">
+                    </div>
+                    <div class="form">
+                        <form method="post" action="C:\wamp64\www\text\php\mourchid_base.php">
+                            <label for="nom">Nom de famille</label>
+                            <input type="text" id="nom" name="nom">
+                            <label for="prenom">Prenom du candidat</label>
+                            <input type="text" id="prenom" name="pre">
+                            <label for="mail">Adresse email valide</label>
+                            <input type="email" id="mail" name="mail">
+                            <label for="num">Numéro de téléphone valide</label>
+                            <input type="number" name="num" id="num">
+                            <label for="pass">Créer un mot de passe</label>
+                            <input type="text" id="pass" name="pass" placeholder="Un mot de passe compliqué de 6 caratères">
+                            <input type="submit" value="S'inscrire">
+
+                        </form>
+                    </div>
+                </div>
+            </main>
+            <footer>
+                <div>
+                    Nous sommes basés au collège Kpondéhoun à Porto-Novo<br>
+                    Nous contactez directement <a href="tel:+2290147998068" target="_blank">+229 0147998068</a>
+                    Ou sur <a href="http://wa.me/+229 0194853019" target="_blank">WhatsApp</a>  via le +229 0194853019
+                    <br>
+                    &copy; Copyright Août 2025. Tous droits réservés. 
+                </div>
+            </footer>
+            <script>
+                function Menu(){
+                    document.getElementById("menu").classList.toggle("show");
+                };
+            </script>
+        </body>
+    </html>

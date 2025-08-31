@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+    <html lang="fr-FR">
+        <head>
+            <title>Paiement_GME</title>
+            <meta charset="utf-8">
+            <meta name="viewport" width="device-with, initial-scale=1.0">
+            <link rel="stylesheet" href="style.css">
+        </head>
+        <body>
+            <header>
+                <h2>Bienvenue! Vous êtes sur le site internet du Groupe Mourchid Excellence 🎓.</h2>
+                <div>
+                    <nav>
+                        <button class="burger" onclick="Menu()">≡</button>
+                        <ul id="menu">
+                            <li><a href="index.html">Accueil</a> </li>
+                            <li><a href="planning.html" target="_blank">Planning</a> </li>
+                            <li><a href="travaux.html" target="_blank">Travaux</a> </li>
+                            <li><a href="paiement.html">Paiement</a> </li>
+                            <li><a href="compte.html" target="_blank">Connexion</a> </li>
+                            <li><a href="inscrip.html">Inscription</a> </li>
+                        </ul>
+                    </nav>
+                </div>
+            </header>
+            <main>
+                <div class="ptar">
+                    <span class="tar">
+                        Nos tarifs
+                    </span>
+                
+                    <table>
+                        <thead style="font-weight: bold;">
+                            <td>Classe</td>
+                            <td>3em</td>
+                            <td>1ère</td>
+                            <td>Tle</td>
+                        </thead>
+                        <tr>
+                            <td>
+                                Tarifs <br>en FCFA
+                            </td>
+                            <td>200</td>
+                            <td>300</td>
+                            <td>500</td>
+                        </tr>
+                    </table>
+                </div>
+                <div class="sous">
+                    <fieldset>
+                        <legend>Souscrire à un module</legend>
+                        <form method="post" action="">
+                            <label for="name">Nom de famille</label>
+                            <input type="text" id="name" name="nom" placeholder="Nom de l'élève">
+                            
+                            <label for="pre">Prénom</label>
+                            <input type="text" id="pre" name="pre" placeholder="Prenom de l'élève">
+                            
+                            <select name="clax" id="clax">
+                                <option value="clas">Classe</option>
+                                <option value="3">3em</option>
+                                <option value="1">1ère</option>
+                                <option value="0">Tle</option>
+                            </select><br>
+                            
+                        </form>
+                        <button onclick="frai()">Continuer</button>
+                    </fieldset>
+                    <div id="suite"></div><br>
+                    <button onclick="pai()">Paiement</button>
+                </div>
+                <div class="from">
+                    <fieldset style="width: 400px">
+                        <legend>Paiement</legend>
+                        <form>
+                            <label for="num">Nombre de paiment à effectuer</label>
+                            <input type="number" id="num" value="1" name="num">
+                            <label for="mail">Adresse mail pour la confirmation</label>
+                            <input type="mail" id="mail" name="mail" placeholder="Votre mail pour recevoir la confirmation du succès du transfert. ">
+
+                        </form>
+                        <br>
+                        <div>
+                            Voici nos comptes: <br>
+                            <strong>MTN</strong> : +2290156468658 <strong>Nom et Prénom</strong> : TONOUKOIN Claude ;<br>
+                            <strong>Celtiis</strong> : +2290147998068 <strong>Nom et Prénom</strong> : TONOUKOIN Wasfade ;<br>
+                            <strong>Moov</strong> : +2290194853019 <strong>Nom et Prénom</strong> : SOSSOU Viviane.<br>
+                        </div>
+                    </fieldset>
+                </div>
+            </main>
+            <footer>
+                <div>
+                    Nous sommes basés au collège Kpondéhoun à Porto-Novo<br>
+                    Nous contactez directement <a href="tel:+2290147998068" target="_blank">+229 0147998068</a>
+                    Ou sur <a href="http://wa.me/+229 0194853019" target="_blank">WhatsApp</a>  via le +229 0194853019
+                    <br>
+                    &copy; Copyright Août 2025. Tous droits réservés. 
+                </div>
+            </footer>
+            <script>
+                
+                function frai(){
+                    let choi = document.getElementById("clax").value;
+                    let text = "";
+                    switch (choi){
+                        case "3" : {text = "Vous avez souscrire a un module de 3em à 200 FCFA"};
+                            break;
+                        case "1" : {text = "Vous avez souscrire a un module de 1ère à 300 FCFA"};
+                            break;
+                        case "0" : {text = "Vous avez souscrire a un module de Tle à 500 FCFA"};
+                            break;
+                        default : {text= "Choix de la classe invalide "};
+                    }
+                    let suite = document.getElementById("suite").textContent=text;
+
+                }
+                function Menu(){
+                    document.getElementById("menu").classList.toggle("show");
+                } 
+            </script>
+        </body>
+    </html>
